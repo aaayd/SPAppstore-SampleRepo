@@ -3,6 +3,17 @@
   "name": "SPAppstore sample repository",
   "apps": [
     {
+      "id": "0x000000D0",
+      "name": "Doom",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "summary": "Doom, the shareware episode, with touch controls. Sound effects, no music. Not car-tested yet. Only while parked.",
+      "author": "id Software / doomgeneric",
+      "url": "packages/0x000000D0-0.1.0.vbf",
+      "size": 2742897,
+      "sha256": "590440f18eae51a6b88331456c8d3444596ebb58e8aca370cac1a97c6153b2fa"
+    },
+    {
       "id": "0x4F490003",
       "name": "Hello GL",
       "version": "1.0.0",

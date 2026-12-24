@@ -22,6 +22,7 @@ aaayd/SPAppstore-SampleRepo
 |---|---|---|---|---|
 | Hello Tile | 1.0.0 | all | X119 / OpenIHU | [OpenIHU](https://github.com/x119/OpenIHU) (MIT) |
 | Hello GL | 1.0.0 | all | X119 / OpenIHU | [OpenIHU](https://github.com/x119/OpenIHU) (MIT) |
+| Doom | 0.1.0 | all | id Software / doomgeneric | [doomgeneric](https://github.com/ozkl/doomgeneric) (GPL 2.0), shareware WAD. Beta: not run on a car yet |
 | Sensus Capture | SF | 3.0 | sls13n | [sensus-capture](https://github.com/sls13n/sensus-capture) (MIT) |
 
 Hello Tile has been installed through Homebrew on a car; the other two have not.
