@@ -5,13 +5,22 @@
     {
       "id": "0x000000D0",
       "name": "Doom",
-      "version": "0.1.0",
-      "versionCode": 1,
-      "summary": "Doom, the shareware episode, with touch controls. Sound effects, no music. Not car-tested yet. Only while parked.",
+      "version": "0.2.0",
+      "versionCode": 3,
+      "summary": "Need we say more. Played with the volume knob and the skip buttons. New: sound, full screen. Only while parked.",
       "author": "id Software / doomgeneric",
-      "url": "packages/0x000000D0-0.1.0.vbf",
-      "size": 2742897,
-      "sha256": "590440f18eae51a6b88331456c8d3444596ebb58e8aca370cac1a97c6153b2fa"
+      "url": "packages/0x000000D0-0.2.0.vbf",
+      "size": 2757088,
+      "sha256": "59387ac8b509abbe330eb39215fad9bd054469c0e7d32f829ac865bb1724ee44",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "versionCode": 1,
+          "url": "packages/0x000000D0-0.1.0.vbf",
+          "size": 2742897,
+          "sha256": "590440f18eae51a6b88331456c8d3444596ebb58e8aca370cac1a97c6153b2fa"
+        }
+      ]
     },
     {
       "id": "0x4F490003",
