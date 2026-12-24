@@ -1,0 +1,7 @@
+# app folders you are working on: only the packages made from them are published
+/apps/
+/src/
+/tools/
+/build/
+/upload/
+__pycache__/

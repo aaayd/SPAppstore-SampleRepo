@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "name": "SPAppstore sample repository",
+  "apps": [
+    {
+      "id": "0x4F490003",
+      "name": "Hello GL",
+      "version": "1.0.0",
+      "versionCode": 100,
+      "summary": "Native OpenGL ES tap-counting tile: the OpenIHU SDK sample. An experiment, the unit may refuse to start it.",
+      "author": "X119 / OpenIHU",
+      "url": "packages/0x4F490003-1.0.0.zip",
+      "size": 11967,
+      "sha256": "c6265998da14ac23edac05ce61bd8eee6ce92e67c5b38d60b6505922500ecb04",
+      "icon": "images/hello-gl.png"
+    },
+    {
+      "id": "0x4F490001",
+      "name": "Hello Tile",
+      "version": "1.0.0",
+      "versionCode": 100,
+      "summary": "Tap-counting tile and clock in plain QML: the OpenIHU SDK sample.",
+      "author": "X119 / OpenIHU",
+      "url": "packages/0x4F490001-1.0.0.zip",
+      "size": 8761,
+      "sha256": "02ec8bc365f6453c6040e62d802ab83330125f9f23504f9e09cb41f8c989aa75"
+    },
+    {
+      "id": "0x00000081",
+      "name": "Sensus Capture",
+      "version": "SF",
+      "versionCode": 1,
+      "summary": "Backs up the NOR flash and eMMC of an IHU-3.0 and copies the backup to USB. Needs 7 GiB free on both.",
+      "author": "sls13n",
+      "url": "packages/0x00000081-SF.vbf",
+      "size": 275922,
+      "sha256": "f1c6cf2129858cd02993795a30c07eac9e791a7799e7d0f9874728b32d429fd4",
+      "ihu": [
+        "3.0"
+      ]
+    }
+  ]
+}
