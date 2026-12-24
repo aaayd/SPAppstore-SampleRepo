@@ -29,6 +29,9 @@ car refuses the download.
 For a `.vbf` it is the same, with the file in place of the folder. The number is the one in the `ManifestFile.ini` inside it,
 not the `sw_version` letters of the VBF.
 
+If your app is in [SPAppstore-Repo](https://github.com/aaayd/SPAppstore-Repo#add-your-app), the repository that is on by default, do the same in your fork of it
+and make a pull request.
+
 ## What people see
 
 | Your repository has | The button under **Apps** |

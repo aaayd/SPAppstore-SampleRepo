@@ -60,6 +60,9 @@ git remote add origin https://github.com/yourname/my-car-apps.git && git push -u
 
 Then type `yourname/my-car-apps` in Homebrew under **Repositories**, **Add repository**.
 
+**Want your app listed for everyone?** Make a pull request to [SPAppstore-Repo](https://github.com/aaayd/SPAppstore-Repo#add-your-app), the repository that is on
+by default in Homebrew.
+
 ## Licences
 
 `repo-tool.py` is part of Homebrew, under the

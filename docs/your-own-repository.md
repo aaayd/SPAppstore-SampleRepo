@@ -166,6 +166,11 @@ What can be typed:
 
 A typing mistake can be corrected with the pencil next to it.
 
+### Get your app listed by default
+
+People have to add your repository themselves. To have your app listed for everyone, make a pull request to
+[SPAppstore-Repo](https://github.com/aaayd/SPAppstore-Repo#add-your-app), the repository that is on by default in Homebrew.
+
 ## 6. Test on a branch first
 
 Put what is not ready on a branch of its own. People who added the repository keep seeing `main`.
