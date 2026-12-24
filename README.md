@@ -45,8 +45,6 @@ No source code: that belongs in each app's own repository.
 The apps show the ways there are: Hello GL has its picture from `images/`, the others from inside their package. Sensus
 Capture is the `.vbf` as its author released it, the others are zips. Named pictures and VBFs need Homebrew 0.1.16 or later.
 
-The `dev` branch lists Hello Tile only. It is there to try the **Branch** button on Homebrew's Repositories tab.
-
 ## Make your own
 
 **[Your own repository, step by step](docs/your-own-repository.md)** covers the app package, publishing, adding it in

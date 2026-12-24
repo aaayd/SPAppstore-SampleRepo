@@ -190,28 +190,14 @@ git merge dev
 git push
 ```
 
-This repository has a `dev` branch to try the button with.
-
 Going back to `main` in Homebrew does not put the older version of the app back. For that, open **Installed**, **Versions**,
 or remove the app and install it again.
 
 ## 7. Release an update
 
-1. Raise `ApplicationVersion` in `ManifestFile.ini`, and `version` in `store.json`.
-2. Add, check and publish:
-
-   ```sh
-   python repo-tool.py add . path/to/MyApp
-   python repo-tool.py check .
-   git add -A
-   git commit -m "MyApp 1.1.0"
-   git push
-   ```
-
-`add` replaces the app's entry. The version before stays in the list as an older one that people can go back to
-(**Installed**, **Versions**). `--forget` does not keep it, `add ... --older` adds one from before, and
-`remove . "My App" --version 1.0.0` takes one out that should not be used any more. Cars show the update after the next refresh. An update keeps the app's `data`
-folder (next to its `app` folder on the unit), so keep settings there. Removing the app deletes it.
+Raise `ApplicationVersion` in `ManifestFile.ini`, then `add`, `check` and push again. Cars that have the app show a green
+**Update** button after their next refresh. **[Release an update of your app](updating-an-app.md)** has the steps, and what to
+look at when the button does not come.
 
 To take an app out of the list: `python repo-tool.py remove . "My App"`. Cars that have it keep it.
 
@@ -223,7 +209,7 @@ To take an app out of the list: `python repo-tool.py remove . "My App"`. Cars th
 | "The server answered 404 for ..." | The name is mistyped, the repository is private, or `spappstore.json` is not at its top. |
 | "There is no app list (spappstore.json) on this branch." | The chosen branch has none. Choose another, or add it there. |
 | No **Branch** button | There is only one branch, or it was pushed after the last refresh. If the entry says "branches could not be read", tap the pencil and type `yourname/repo@branch`. |
-| No update is offered | `ApplicationVersion` was not raised. |
+| No update is offered | `ApplicationVersion` was not raised, most often. See [the list](updating-an-app.md#no-update-button). |
 | "Your IHU is not supported for this application" | The `ihu` list leaves out this car's version. The "i" at the top of Homebrew shows the version, and has a switch that lets you install it anyway. |
 | "An app with this ID is already on the unit ..." | Another app uses your `PackageID`. Pick another number. |
 | "The download does not match the checksum ..." | The zip was changed after `add`. Add it again and push both files. If you just did, wait 5 minutes. |
