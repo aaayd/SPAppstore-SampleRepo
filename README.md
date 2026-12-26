@@ -60,6 +60,15 @@ git remote add origin https://github.com/yourname/my-car-apps.git && git push -u
 
 Then type `yourname/my-car-apps` in Homebrew under **Repositories**, **Add repository**.
 
+**Does your app write logs?** Write them to the place that all apps share, in a folder with your app's name:
+
+```
+\HDD3\homebrew\logs\<App>\<program>.log
+```
+
+Write nothing private there: any app can read it. [The rules, and a C file that does it for you](https://github.com/aaayd/SPAppstore/blob/main/docs/logging.md). The sample apps here are older
+and do not do this yet.
+
 **Want your app listed for everyone?** Make a pull request to [SPAppstore-Repo](https://github.com/aaayd/SPAppstore-Repo#add-your-app), the repository that is on
 by default in Homebrew.
 
