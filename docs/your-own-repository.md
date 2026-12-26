@@ -169,8 +169,8 @@ A typing mistake can be corrected with the pencil next to it.
 
 ### Being found on the Discover page
 
-On **Repositories**, **Discover** lists public GitHub repositories that others have published, each with an **Add** button. Discover is
-in the beta of Homebrew for now (December 2026), and comes to everyone with a later release.
+On **Repositories**, **Discover** lists public GitHub repositories that others have published, each with an **Add** button. This needs
+Homebrew 1.2.0 or later.
 
 Yours gets on that page by itself, some time after you publish it. You decide with one line at the top of `spappstore.json`:
 
