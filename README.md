@@ -69,6 +69,10 @@ Then type `yourname/my-car-apps` in Homebrew under **Repositories**, **Add repos
 Write nothing private there: any app can read it. [The rules, and a C file that does it for you](https://github.com/aaayd/SPAppstore/blob/main/docs/logging.md). The sample apps here are older
 and do not do this yet.
 
+**Will people find your repository?** Yes, by itself: **Discover** in Homebrew lists public GitHub repositories that have a
+`spappstore.json` at the top. To keep yours off that page, put `"discoverable": false` at the top of that file.
+[How it works](docs/your-own-repository.md#being-found-on-the-discover-page).
+
 **Want your app listed for everyone?** Make a pull request to [SPAppstore-Repo](https://github.com/aaayd/SPAppstore-Repo#add-your-app), the repository that is on
 by default in Homebrew.
 

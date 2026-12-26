@@ -1,6 +1,7 @@
 {
   "format": 1,
   "name": "SPAppstore sample repository",
+  "discoverable": true,
   "apps": [
     {
       "id": "0x4F490003",

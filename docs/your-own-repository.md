@@ -27,7 +27,8 @@ cd my-car-apps
 python repo-tool.py init . --name "My car apps"
 ```
 
-The name is what people see in Homebrew. You can change it later at the top of `spappstore.json`.
+The name is what people see in Homebrew. You can change it later at the top of `spappstore.json`. The line `"discoverable"` there says
+whether [people can find your repository](#being-found-on-the-discover-page).
 
 ## 2. Make the app package
 
@@ -166,9 +167,45 @@ What can be typed:
 
 A typing mistake can be corrected with the pencil next to it.
 
+### Being found on the Discover page
+
+On **Repositories**, **Discover** lists public GitHub repositories that others have published, each with an **Add** button. Discover is
+in the beta of Homebrew for now (December 2026), and comes to everyone with a later release.
+
+Yours gets on that page by itself, some time after you publish it. You decide with one line at the top of `spappstore.json`:
+
+```json
+{
+  "format": 1,
+  "name": "My car apps",
+  "discoverable": true,
+  "apps": [ ]
+}
+```
+
+| `"discoverable"` | On the Discover page |
+|---|---|
+| `true` | shown |
+| no such line | shown |
+| `false` | not shown |
+
+* Write `true` or `false` without quotation marks. Anything else than `true` counts as `false`. `python repo-tool.py check .` says which
+  one Homebrew takes it for.
+* `init` writes the line with `true`. Lists made with an older `repo-tool.py` do not have it, and are shown: add the line yourself
+  to change that. It is safe to edit by hand, `add` leaves it as it is.
+* The file on the default branch counts, usually `main`. After a push, the change shows within minutes.
+* **`false` does not make a repository private.** Anyone who knows its address can still add it, and see it on GitHub.
+* A repository without apps is not shown.
+
+People can search that page by the name of the repository, its address and the names of its apps, and tap a repository to see its
+apps with their `summary`. So a clear name and a good summary help.
+
+Not on the page? Homebrew uses the search of [gitgrep.com](https://www.gitgrep.com), which does not know every repository and gives at most 30.
+Yours can always be added by its address.
+
 ### Get your app listed by default
 
-People have to add your repository themselves. To have your app listed for everyone, make a pull request to
+On the Discover page people still have to add your repository themselves. To have your app listed for everyone, make a pull request to
 [SPAppstore-Repo](https://github.com/aaayd/SPAppstore-Repo#add-your-app), the repository that is on by default in Homebrew.
 
 ## 6. Test on a branch first
@@ -213,6 +250,7 @@ To take an app out of the list: `python repo-tool.py remove . "My App"`. Cars th
 | The change does not show up | GitHub serves files up to 5 minutes old. Wait, then tap the refresh arrow on **Repositories**. |
 | "The server answered 404 for ..." | The name is mistyped, the repository is private, or `spappstore.json` is not at its top. |
 | "There is no app list (spappstore.json) on this branch." | The chosen branch has none. Choose another, or add it there. |
+| Your repository is not on the **Discover** page | `"discoverable"` is not `true`, it has no apps yet, or the search does not know it. See [Discover](#being-found-on-the-discover-page). |
 | No **Branch** button | There is only one branch, or it was pushed after the last refresh. If the entry says "branches could not be read", tap the pencil and type `yourname/repo@branch`. |
 | No update is offered | `ApplicationVersion` was not raised, most often. See [the list](updating-an-app.md#no-update-button). |
 | "Your IHU is not supported for this application" | The `ihu` list leaves out this car's version. The "i" at the top of Homebrew shows the version, and has a switch that lets you install it anyway. |
